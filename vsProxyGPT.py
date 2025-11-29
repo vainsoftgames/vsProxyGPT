@@ -472,4 +472,4 @@ async def proxy_v1(full_path: str, request: Request):
 
 if __name__ == "__main__":
         import uvicorn
-        uvicorn.run("proxy_gpt:app", host="0.0.0.0", port=7001, reload=False)
+        uvicorn.run("vsProxyGPT:app", host="0.0.0.0", port=7001, reload=False)
